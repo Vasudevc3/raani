@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Portfolio</title>
+
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial, sans-serif;
+      }
+
+      body {
+        background: #2a2929;
+        color: #3a3636;
+      }
+
+      header {
+        background: #222;
+        color: rgb(204, 28, 28);
+        padding: 20px 50px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+
+      .logo {
+        font-size: 28px;
+        font-weight: bold;
+      }
+
+      nav ul {
+        list-style: none;
+        display: flex;
+      }
+
+      nav ul li {
+        margin-left: 20px;
+      }
+
+      nav ul li a {
+        color: white;
+        text-decoration: none;
+        transition: 0.3s;
+      }
+
+      nav ul li a:hover {
+        color: #6f9196;
+      }
+
+      .hero {
+        height: 90vh;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        background: linear-gradient(to right, #00bcd4, #3f51b5);
+        color: white;
+      }
+
+      .hero h1 {
+        font-size: 60px;
+      }
+
+      .hero p {
+        font-size: 22px;
+        margin: 15px 0;
+      }
+
+      .btn {
+        display: inline-block;
+        padding: 12px 25px;
+        background: white;
+        color: #3f51b5;
+        text-decoration: none;
+        border-radius: 5px;
+        font-weight: bold;
+      }
+
+      section {
+        padding: 70px 10%;
+      }
+
+      .section-title {
+        text-align: center;
+        margin-bottom: 40px;
+        font-size: 36px;
+      }
+
+      .about {
+        text-align: center;
+      }
+
+      .projects {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 20px;
+      }
+
+      .project-card {
+        background: white;
+        padding: 20px;
+        border-radius: 10px;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        transition: 0.3s;
+      }
+
+      .project-card:hover {
+        transform: translateY(-5px);
+      }
+
+      .skills {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+      }
+
+      .skill {
+        background: #3f51b5;
+        color: white;
+        padding: 10px 20px;
+        border-radius: 25px;
+      }
+
+      .contact {
+        text-align: center;
+      }
+
+      .contact a {
+        color: #3f51b5;
+        text-decoration: none;
+        font-weight: bold;
+      }
+      .email {
+        color:rgb(174, 21, 139)
+        
+      }
+
+      footer {
+        background: #222;
+        color: white;
+        text-align: center;
+        padding: 20px;
+      }
+
+      @media (max-width: 768px) {
+        .hero h1 {
+          font-size: 40px;
+        }
+
+        header {
+          flex-direction: column;
+          gap: 15px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="logo">My Portfolio</div>
+      <nav>
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><a href="#email"></a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <h1>Hello, I'm vasu</h1>
+      <p>Web Developer | Designer | Freelancer</p>
+      <a href="#projects" class="btn">View My Work</a>
+    </section>
+
+    <section id="about">
+      <h2 class="section-title">About Me</h2>
+      <div class="about">
+        <p>
+          I am a passionate web developer who loves creating responsive and
+          user-friendly websites. I specialize in HTML, CSS, JavaScript, and
+          modern web technologies.
+        </p>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2 class="section-title">Projects</h2>
+      <div class="projects">
+        <div class="project-card">
+          <h3>Project One</h3>
+          <p>
+            Responsive business website built with HTML, CSS, and JavaScript.
+          </p>
+        </div>
+
+        <div class="project-card">
+          <h3>Project Two</h3>
+          <p>E-commerce landing page with modern UI design.</p>
+        </div>
+
+        <div class="project-card">
+          <h3>Project Three</h3>
+          <p>Portfolio website showcasing creative work and skills.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2 class="section-title">Skills</h2>
+      <div class="skills">
+        <div class="skill">HTML</div>
+        <div class="skill">CSS</div>
+        <div class="skill">JavaScript</div>
+        <div class="skill">React</div>
+        <div class="skill">Node.js</div>
+        <div class="skill">UI/UX Design</div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2 class="section-title">Contact Me</h2>
+      <div class="contact">
+        <p>Email: yourname@email.com</p>
+        <p>Phone: +91 98765 43210</p>
+        <p>
+          LinkedIn:
+          <a href="#">linkedin.com/in/yourname</a>
+        </p>
+      </div>
+    </section>
+     
+    <section id="email">
+        <h3 class="section-title">email</h3>
+        <div class="email">
+            <p>email:mydddd</p>
+        </div>
+    </section>
+
+    <footer>
+      <p>&copy; 2026 Your Name. All Rights Reserved.</p>
+    </footer>
+  </body>
+</html>
